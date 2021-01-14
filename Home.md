@@ -21,6 +21,7 @@ file_list = [G_10_80_1,
 
 data is saved to an excel sheet, to form a table and a graph.
 ![](https://github.com/Hadas-l/OOP_Ex3/blob/main/images/data.png)
+
 ![](https://github.com/Hadas-l/OOP_Ex3/blob/main/images/graph.png)
 
 as we can see, data is spread nicely among python, java, and networkx execution times. <br/>
